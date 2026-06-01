@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1311"/><stop offset="1" stop-color="#0b0f1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg3)"/>
+  <text x="120" y="110" fill="#fff" font-size="44" font-weight="700">Trade Reconciliation</text>
+  <text x="120" y="150" fill="#34d399" font-size="23" font-family="'JetBrains Mono',monospace">MCP server · backtest vs live · pre-given matches</text>
+  <!-- summary cards -->
+  <g font-weight="700">
+    <rect x="120" y="200" width="310" height="130" rx="16" fill="#0e1a17" stroke="#1d3a2f"/>
+    <text x="148" y="248" fill="#64748b" font-size="20">Matched</text>
+    <text x="148" y="304" fill="#34d399" font-size="44">1,284</text>
+    <rect x="450" y="200" width="310" height="130" rx="16" fill="#1a1410" stroke="#3a2f1d"/>
+    <text x="478" y="248" fill="#64748b" font-size="20">Missing</text>
+    <text x="478" y="304" fill="#fbbf24" font-size="44">37</text>
+    <rect x="780" y="200" width="310" height="130" rx="16" fill="#1a1012" stroke="#3a1d22"/>
+    <text x="808" y="248" fill="#64748b" font-size="20">Extra</text>
+    <text x="808" y="304" fill="#f87171" font-size="44">12</text>
+    <rect x="1110" y="200" width="310" height="130" rx="16" fill="#101424" stroke="#1d2440"/>
+    <text x="1138" y="248" fill="#64748b" font-size="20">Price mismatch</text>
+    <text x="1138" y="304" fill="#818cf8" font-size="44">21</text>
+  </g>
+  <!-- table -->
+  <rect x="120" y="380" width="1300" height="420" rx="16" fill="#0c1118" stroke="#1c2333"/>
+  <g font-family="'JetBrains Mono',monospace" font-size="20">
+    <text x="150" y="430" fill="#64748b">symbol</text><text x="430" y="430" fill="#64748b">side</text>
+    <text x="600" y="430" fill="#64748b">bt price</text><text x="820" y="430" fill="#64748b">live price</text>
+    <text x="1080" y="430" fill="#64748b">Δ</text><text x="1250" y="430" fill="#64748b">status</text>
+    <line x1="150" y1="450" x2="1390" y2="450" stroke="#1c2333"/>
+  </g>
+  <g font-family="'JetBrains Mono',monospace" font-size="22" fill="#cbd5e1">
+    <text x="150" y="500">NIFTY 24500 CE</text><text x="430" y="500">BUY</text><text x="600" y="500">142.30</text><text x="820" y="500">142.30</text><text x="1080" y="500" fill="#34d399">0.00</text><text x="1250" y="500" fill="#34d399">match</text>
+    <text x="150" y="560">BANKNIFTY 51000 PE</text><text x="430" y="560">SELL</text><text x="600" y="560">318.55</text><text x="820" y="560" fill="#fbbf24">319.10</text><text x="1080" y="560" fill="#fbbf24">+0.55</text><text x="1250" y="560" fill="#fbbf24">price</text>
+    <text x="150" y="620">FINNIFTY 23400 CE</text><text x="430" y="620">BUY</text><text x="600" y="620">88.00</text><text x="820" y="620" fill="#f87171">—</text><text x="1080" y="620" fill="#f87171">—</text><text x="1250" y="620" fill="#f87171">missing</text>
+    <text x="150" y="680">NIFTY 24600 PE</text><text x="430" y="680">SELL</text><text x="600" y="680">95.40</text><text x="820" y="680">95.40</text><text x="1080" y="680" fill="#34d399">0.00</text><text x="1250" y="680" fill="#34d399">match</text>
+    <text x="150" y="740">MIDCPNIFTY 12800 CE</text><text x="430" y="740">BUY</text><text x="600" y="740">61.25</text><text x="820" y="740">61.25</text><text x="1080" y="740" fill="#34d399">0.00</text><text x="1250" y="740" fill="#34d399">match</text>
+  </g>
+</svg>
