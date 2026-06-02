@@ -115,7 +115,9 @@ export const featuredProjects = [
       label: 'Open RMG demo',
       poster: '/posters/rmg.svg',
       // Isolated container pointed at the rmg_dev mock database — no real data.
-      note: 'Isolated container on a seeded rmg_dev mock DB. Demo login: demo / demo123',
+      note: 'Isolated container on a seeded rmg_dev mock database — no real data.',
+      // Shown as a prominent login hint on the card.
+      credentials: { user: 'demo', password: 'demo123' },
     },
   },
 ]
@@ -129,7 +131,7 @@ export const secondaryProjects = [
     stack: ['React', 'JavaScript', 'CoinGate API', 'Tailwind CSS'],
     links: {
       github: '', // add repo URL
-      live: '', // add live URL
+      live: 'https://bitbye.onrender.com/',
     },
   },
   {
@@ -140,7 +142,7 @@ export const secondaryProjects = [
     stack: ['React', 'Node.js', 'Express.js'],
     links: {
       github: '',
-      live: '',
+      live: 'https://delhi-metro-card.onrender.com/',
     },
   },
 ]

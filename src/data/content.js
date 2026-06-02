@@ -5,7 +5,7 @@ export const profile = {
   role: 'Software Engineer',
   tagline: 'I build AI-native interfaces, real-time fintech systems, and MCP server integrations.',
   blurb:
-    'Software Engineer with 1.5+ years of experience shipping production systems — full-stack with React, FastAPI and Python, with hands-on expertise in LLM tool integration, time-series data pipelines, and Docker/Nginx deployments.',
+    'Software Engineer with 2+ years of experience shipping production systems — full-stack with React, FastAPI and Python, with hands-on expertise in LLM tool integration, time-series data pipelines, and Docker/Nginx deployments.',
   location: 'Noida, India',
   email: 'shubhamgetmail@gmail.com',
   phone: '+91 99902 68108',
@@ -18,7 +18,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: '1.5+', label: 'Years building production systems' },
+  { value: '2+', label: 'Years building production systems' },
   { value: '20+', label: 'Backend services deployed' },
   { value: '4', label: 'Real-time fintech platforms' },
 ]
@@ -71,12 +71,18 @@ export const experience = [
   },
 ]
 
-export const education = {
-  school: 'Maharaja Surajmal Institute of Technology, GGSIPU',
-  degree: 'B.Tech in Information Technology',
-  period: 'Sept 2022 — June 2025',
-  score: 'CGPA: 7.92 / 10',
-}
+export const education = [
+  {
+    school: 'Maharaja Surajmal Institute of Technology, GGSIPU',
+    degree: 'B.Tech in Information Technology',
+    period: 'Sept 2022 — June 2025',
+  },
+  {
+    school: 'Rajokari Institute of Technology, DSEU',
+    degree: 'Diploma in Information Technology',
+    period: '2018 — 2021',
+  },
+]
 
 export const achievements = [
   'Selected to design the Doc Appointment App UI for Code for GovTech Hackathon 2024 — delivered an accessible appointment-tracking interface under competition constraints.',

@@ -12,7 +12,7 @@ export default function About() {
         <Reveal className="lg:col-span-3">
           <p className="text-lg leading-relaxed text-slate-300">{profile.blurb}</p>
           <p className="mt-4 leading-relaxed text-slate-400">
-            Over the last year and a half I&apos;ve taken systems from prototype to production —
+            Over the last couple of years I&apos;ve taken systems from prototype to production —
             turning a trade-reconciliation service into an MCP server LLMs can call directly,
             standing up 20+ Dockerized backends behind Nginx and Cloudflare, and building
             real-time charting platforms that quants and risk teams use every day.
@@ -31,11 +31,14 @@ export default function About() {
                 <GraduationCap size={20} />
                 <h3 className="font-display font-semibold text-white">Education</h3>
               </div>
-              <p className="font-medium text-slate-200">{education.degree}</p>
-              <p className="mt-1 text-sm text-slate-400">{education.school}</p>
-              <div className="mt-2 flex items-center justify-between text-xs text-slate-500">
-                <span>{education.period}</span>
-                <span className="font-mono text-brand-400">{education.score}</span>
+              <div className="space-y-4">
+                {education.map((edu) => (
+                  <div key={edu.school}>
+                    <p className="font-medium text-slate-200">{edu.degree}</p>
+                    <p className="mt-1 text-sm text-slate-400">{edu.school}</p>
+                    <p className="mt-1 text-xs text-slate-500">{edu.period}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </Reveal>

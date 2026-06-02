@@ -1,4 +1,4 @@
-import { Check, ExternalLink, Lock } from 'lucide-react'
+import { Check, ExternalLink, Lock, KeyRound } from 'lucide-react'
 import Reveal from './ui/Reveal'
 import SectionHeading from './ui/SectionHeading'
 import DemoFrame from './DemoFrame'
@@ -60,6 +60,25 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
+
+              {p.demo.credentials && (
+                <div className="mt-6 inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-amber-400/30 bg-amber-400/10 px-4 py-2.5 text-sm">
+                  <span className="inline-flex items-center gap-1.5 font-semibold text-amber-300">
+                    <KeyRound size={15} />
+                    Demo login
+                  </span>
+                  <span className="text-slate-300">
+                    user&nbsp;
+                    <code className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-amber-200">
+                      {p.demo.credentials.user}
+                    </code>
+                    &nbsp;·&nbsp;password&nbsp;
+                    <code className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-amber-200">
+                      {p.demo.credentials.password}
+                    </code>
+                  </span>
+                </div>
+              )}
 
               {p.demo.url && (
                 <a
