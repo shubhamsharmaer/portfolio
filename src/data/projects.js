@@ -92,6 +92,15 @@ export const featuredProjects = [
       poster: '/posters/leakage.svg',
       // First version of the dashboard, running in demo mode with pre-loaded matches.
       note: 'Dashboard v1 in demo mode with pre-given matches (no live broker data).',
+      // Pre-defined query that returns results in the demo — shown as a hint on the card.
+      sampleQuery: {
+        backtest_algo: 'BHL_CC_SS JAN26',
+        live_algo: '2BHLCC_SS',
+        clientId: 'D0252100',
+        broker: 'Alpha',
+        start_date: '2026-01-01',
+        end_date: '2026-02-02',
+      },
     },
   },
   {

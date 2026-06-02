@@ -1,4 +1,4 @@
-import { Check, ExternalLink, Lock, KeyRound } from 'lucide-react'
+import { Check, ExternalLink, Lock, KeyRound, SlidersHorizontal } from 'lucide-react'
 import Reveal from './ui/Reveal'
 import SectionHeading from './ui/SectionHeading'
 import DemoFrame from './DemoFrame'
@@ -60,6 +60,22 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
+
+              {p.demo.sampleQuery && (
+                <div className="mt-6 rounded-lg border border-emerald-400/30 bg-emerald-400/10 px-4 py-3 text-sm">
+                  <span className="mb-2 inline-flex items-center gap-1.5 font-semibold text-emerald-300">
+                    <SlidersHorizontal size={15} />
+                    Try this query
+                  </span>
+                  <div className="flex flex-wrap gap-x-4 gap-y-1.5 font-mono text-xs">
+                    {Object.entries(p.demo.sampleQuery).map(([k, v]) => (
+                      <span key={k} className="text-slate-400">
+                        {k}: <span className="text-emerald-200">{v}</span>
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
 
               {p.demo.credentials && (
                 <div className="mt-6 inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-lg border border-amber-400/30 bg-amber-400/10 px-4 py-2.5 text-sm">
